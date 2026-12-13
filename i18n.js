@@ -19,6 +19,7 @@ function textNodes() {
 function setLang(lang) {
   localStorage.setItem('lang', lang);
   document.documentElement.lang = lang;
+  window.dispatchEvent(new Event('languageChanged'));
 
   textNodes().forEach((node) => {
     if (!originals.has(node)) originals.set(node, node.nodeValue); // angleščina

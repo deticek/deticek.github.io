@@ -190,6 +190,35 @@ const SL = {
     "Eksperimentalni Angular projekt, osredotočen na obrazce in uporabniške vnose.",
   "An experimental web project built with Angular.":
     "Eksperimentalni spletni projekt, narejen z Angularjem.",
+      // ---------- Filtri projektov ----------
+
+  "All": "Vse",
+  "Web": "Splet",
+  "Desktop": "Namizno",
+  "Mobile": "Mobilno",
+  "Games": "Igre",
+  "Other": "Drugo",
+
+  "Search projects...": "Išči projekte...",
+  "Search projects": "Išči projekte",
+  "Technology": "Tehnologija",
+  "All technologies": "Vse tehnologije",
+  "Clear filters": "Počisti filtre",
+
+  "Showing": "Prikazujem",
+  "of": "od",
+  "projects": "projektov",
+
+  "No projects found.": "Nisem našel nobenega projekta.",
+  "Try changing your search or filters.": "Poskusi spremeniti iskanje ali filtre.",
+
+  "GitHub": "GitHub",
+  "Try it out": "Preizkusi",
+
+  "Desktop": "Namizno",
+  "Web": "Splet",
+  "Mobile": "Mobilno",
+  "Games": "Igre",
 
       // ---------- 404 stran ----------
   "404 — Page Not Found | Aleks Detiček": "404 — Stran ne obstaja | Aleks Detiček",

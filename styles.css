@@ -1377,3 +1377,202 @@ a.achievement-item:hover {
     outline:2px solid var(--ink);
     outline-offset:3px
 }
+
+/* ---------- Filtri projektov ---------- */
+
+.project-filters {
+  margin: 35px 0 20px;
+}
+
+/* Iskalnik */
+
+.project-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 1px solid var(--ink-line);
+  border-radius: 8px;
+  background: var(--cream);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.project-search:focus-within {
+  border-color: var(--ink);
+  box-shadow: 3px 3px 0 var(--sand);
+}
+
+.search-icon {
+  font-size: 23px;
+  line-height: 1;
+  color: var(--ink-soft);
+}
+
+.project-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ink);
+  font: 13px var(--sans);
+}
+
+.project-search input::placeholder {
+  color: var(--ink-mute);
+}
+
+.project-search kbd {
+  font: 11px var(--mono);
+  color: var(--ink-mute);
+}
+
+/* Možnosti filtrov */
+
+.project-filter-options {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.category-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  flex: 1;
+}
+
+.category-btn {
+  padding: 7px 13px;
+  border: 1px solid var(--ink-line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink-soft);
+  font: 11px var(--mono);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.category-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.category-btn.active {
+  background: var(--ink);
+  color: var(--cream);
+  border-color: var(--ink);
+}
+
+/* Filter tehnologij */
+
+.technology-filter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.technology-filter label {
+  font: 10px var(--mono);
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.technology-filter select {
+  max-width: 180px;
+  padding: 8px 11px;
+  border: 1px solid var(--ink-line);
+  border-radius: 6px;
+  background: var(--cream);
+  color: var(--ink);
+  font: 11px var(--mono);
+  cursor: pointer;
+}
+
+/* Ponastavitev */
+
+.clear-filters {
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  font: 11px var(--mono);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.clear-filters:hover {
+  color: var(--ink);
+}
+
+/* Število rezultatov */
+
+.project-results {
+  margin-top: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--ink-faint);
+  font: 10px var(--mono);
+  color: var(--ink-soft);
+  letter-spacing: .04em;
+}
+
+/* Če ni zadetkov */
+
+.no-projects {
+  padding: 65px 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--ink-faint);
+}
+
+.no-projects > span {
+  font: 40px var(--mono);
+  color: var(--ink-mute);
+}
+
+.no-projects h3 {
+  font: 500 23px var(--serif);
+  margin: 12px 0 5px;
+}
+
+.no-projects p {
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+/* Prilagoditev za telefone */
+
+@media (max-width: 620px) {
+  .project-filter-options {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .category-filters {
+    gap: 6px;
+  }
+
+  .category-btn {
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .technology-filter {
+    justify-content: space-between;
+  }
+
+  .technology-filter select {
+    flex: 1;
+    max-width: none;
+  }
+
+  .clear-filters {
+    align-self: flex-start;
+    padding: 5px 0;
+  }
+
+  .project-search {
+    padding: 11px 12px;
+  }
+}
