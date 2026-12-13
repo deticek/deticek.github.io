@@ -1,0 +1,6 @@
+[submodule "projects/projects/puzzle15"]
+	path = projects/projects/puzzle15
+	url = https://github.com/deticek/15-puzzle-game.git
+[submodule "projects/15-puzzle-game"]
+	path = projects/15-puzzle-game
+	url = https://github.com/deticek/15-puzzle-game.git
