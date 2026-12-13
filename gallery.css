@@ -1,0 +1,228 @@
+/* ---------- Project cards and image galleries (temporary) ---------- */
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+  gap: 25px;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid var(--ink-faint);
+  border-radius: 10px;
+  background: var(--cream);
+  transition: transform .25s, border-color .25s;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ink-soft);
+}
+
+.project-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.gallery-main {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--ink-faint);
+  border-radius: 7px;
+  background: var(--sand);
+  cursor: zoom-in;
+}
+
+.gallery-main img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+}
+
+.gallery-open-hint {
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: rgba(25, 25, 25, .78);
+  color: #fff;
+  font: 10px var(--mono);
+  opacity: 0;
+  transition: opacity .2s;
+}
+
+.gallery-main:hover .gallery-open-hint,
+.gallery-main:focus-visible .gallery-open-hint {
+  opacity: 1;
+}
+
+.gallery-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.gallery-thumbnails button {
+  height: 58px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--ink-faint);
+  border-radius: 5px;
+  background: var(--sand);
+  cursor: zoom-in;
+  opacity: .75;
+  transition: opacity .2s, border-color .2s;
+}
+
+.gallery-thumbnails button:hover,
+.gallery-thumbnails button:focus-visible {
+  opacity: 1;
+  border-color: var(--ink);
+}
+
+.gallery-thumbnails img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-content {
+  min-width: 0;
+}
+
+.project-content h3 {
+  font: 600 23px var(--serif);
+  letter-spacing: -.035em;
+  margin: 7px 0;
+}
+
+.project-content > p {
+  max-width: 500px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.project-content .project-languages {
+  margin-top: 13px;
+}
+
+.project-content .project-entry-links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 15px;
+}
+
+/* Lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 70px;
+  background: rgba(15, 15, 15, .94);
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox > img {
+  display: block;
+  max-width: 100%;
+  max-height: 82vh;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+.lightbox-close,
+.lightbox-arrow {
+  position: absolute;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.lightbox-close {
+  top: 14px;
+  right: 24px;
+  font-size: 40px;
+  line-height: 1;
+}
+
+.lightbox-arrow {
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 12px;
+  font-size: 54px;
+}
+
+.lightbox-prev { left: 15px; }
+.lightbox-next { right: 15px; }
+
+.lightbox-counter {
+  position: absolute;
+  bottom: 17px;
+  color: #fff;
+  font: 11px var(--mono);
+}
+
+@media (max-width: 850px) {
+  .project-card {
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    gap: 17px;
+    padding: 13px;
+  }
+
+  .gallery-main img { max-height: 200px; }
+  .gallery-thumbnails button { height: 48px; }
+  .project-content h3 { font-size: 20px; }
+}
+
+@media (max-width: 620px) {
+  .project-list { gap: 15px; }
+
+  .project-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 12px;
+  }
+
+  .gallery-main img { max-height: 230px; }
+  .gallery-thumbnails button { height: 64px; }
+  .project-content h3 { font-size: 21px; }
+  .project-content > p { font-size: 12px; }
+  .project-content .project-languages { margin-top: 10px; }
+  .project-content .project-entry-links { margin-top: 12px; }
+
+  .lightbox { padding: 55px 35px; }
+  .lightbox > img { max-height: 72vh; }
+  .lightbox-prev { left: 0; }
+  .lightbox-next { right: 0; }
+}

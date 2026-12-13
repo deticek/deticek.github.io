@@ -14,7 +14,14 @@
       })();
     </script>
 
-    <title>Aleks Detiček — Developer Portfolio</title>
+    <!--
+        Hey developer!
+      
+        Thanks for checking out my source code.
+        Have a nice day!
+    -->
+
+    <title>Aleks Detiček — Portfolio websites</title>
     <meta
       name="description"
       content="Aleks Detiček is a software developer from Slovenia focused on web and desktop application development. Explore his projects, technical skills and experience."
@@ -40,7 +47,9 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="gallery.css" />
     <script src="script.js" defer></script>
+    <script src="gallery.js" defer></script>
     <script src="translations.js"></script>
 
     <script type="application/ld+json">
@@ -65,7 +74,7 @@
         "sameAs": ["https://github.com/deticek"]
       }
     </script>
-  </head>
+</head>
 
   <body>
     <div class="page-grain" aria-hidden="true"></div>
@@ -298,7 +307,7 @@
         </div>
       </section>
 
-      <!-- PROJECTS (podatki enaki kot v projects.js) -->
+      <!-- PROJECTS -->
       <section id="projects" class="projects section-wrap section-block">
         <div class="section-label reveal">
           <span>03 / THINGS I'VE MADE</span><i></i>
@@ -313,92 +322,91 @@
         </div>
 
         <div class="project-list">
-          <article class="project-entry reveal">
-            <div class="project-entry-heading">
-              <div>
-                <span class="project-entry-type">PROJECT 01</span>
-                <h3>Railopt</h3>
-                <p>
-                  A desktop application for transport optimization, built with
-                  Electron.
-                </p>
+          <!-- RAILOPT -->
+          <article class="project-card reveal">
+            <div class="project-gallery" data-gallery="railopt">
+              <button class="gallery-main" type="button" data-image-index="0" aria-label="Open Railopt screenshot 1">
+                <img src="./images/railopt1.png" alt="Railopt screenshot 1">
+                <span class="gallery-open-hint">View gallery ↗</span>
+              </button>
+              <div class="gallery-thumbnails">
+                <button type="button" data-image-index="0" aria-label="View Railopt screenshot 1"><img src="./images/railopt4.png" alt=""></button>
+                <button type="button" data-image-index="1" aria-label="View Railopt screenshot 2"><img src="./images/railopt2.png" alt=""></button>
+                <button type="button" data-image-index="2" aria-label="View Railopt screenshot 3"><img src="./images/railopt3.png" alt=""></button>
               </div>
-              <a
-                class="project-entry-link"
-                href="https://github.com/deticek/railopt"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub ↗
-              </a>
             </div>
-            <div class="tags project-languages">
-              <span>Angular</span>
-              <span>TypeScript</span>
-              <span>Node.js</span>
-              <span>Electron</span>
-              <span>SQL</span>
+
+            <div class="project-content">
+              <span class="project-entry-type">PROJECT 01 · DESKTOP</span>
+              <h3>Railopt</h3>
+              <p>A desktop application for transport optimization, comparing road and rail transport based on costs, delivery times and CO2 emissions.</p>
+              <div class="tags project-languages">
+                <span>Angular</span><span>TypeScript</span><span>Node.js</span><span>Electron</span><span>SQL</span>
+              </div>
+              <div class="project-entry-links">
+                <a class="project-entry-link" href="https://github.com/deticek/railopt" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
             </div>
           </article>
 
-          <article class="project-entry reveal">
-            <div class="project-entry-heading">
-              <div>
-                <span class="project-entry-type">PROJECT 02</span>
-                <h3>Ducky Terminal</h3>
-                <p>
-                  My own customizable terminal emulator, designed for everyday
-                  use.
-                </p>
+          <!-- DUCKY TERMINAL -->
+          <article class="project-card reveal">
+            <div class="project-gallery" data-gallery="ducky">
+              <button class="gallery-main" type="button" data-image-index="0" aria-label="Open Ducky Terminal screenshot 1">
+                <img src="./images/ducky1.png" alt="Ducky Terminal screenshot 1">
+                <span class="gallery-open-hint">View gallery ↗</span>
+              </button>
+              <div class="gallery-thumbnails">
+                <button type="button" data-image-index="0" aria-label="View Ducky Terminal screenshot 1"><img src="./images/ducky2.png" alt=""></button>
+                <button type="button" data-image-index="1" aria-label="View Ducky Terminal screenshot 2"><img src="./images/ducky3.png" alt=""></button>
+                <button type="button" data-image-index="2" aria-label="View Ducky Terminal screenshot 3"><img src="./images/ducky4.png" alt=""></button>
               </div>
-              <a
-                class="project-entry-link"
-                href="https://ducky-terminal-emulator.vercel.app"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Visit website ↗
-              </a>
             </div>
-            <div class="tags project-languages">
-              <span>C#</span>
-              <span>.NET 10</span>
-              <span>Avalonia</span>
+
+            <div class="project-content">
+              <span class="project-entry-type">PROJECT 02 · DESKTOP</span>
+              <h3>Ducky Terminal</h3>
+              <p>My own customizable terminal emulator with multiple terminal panes, workspaces, themes and custom commands.</p>
+              <div class="tags project-languages">
+                <span>C#</span><span>.NET 10</span><span>Avalonia</span>
+              </div>
+              <div class="project-entry-links">
+                <a class="project-entry-link" href="https://github.com/deticek/ducky-terminal-emulator" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="project-entry-link" href="https://ducky-terminal-emulator.vercel.app" target="_blank" rel="noopener noreferrer">Website ↗</a>
+              </div>
             </div>
           </article>
 
-          <article class="project-entry reveal">
-            <div class="project-entry-heading">
-              <div>
-                <span class="project-entry-type">PROJECT 03</span>
-                <h3>BrainBuzz</h3>
-                <p>
-                  A website for creating, sharing and solving custom quizzes.
-                </p>
+          <!-- STUDYBEE -->
+          <article class="project-card reveal">
+            <div class="project-gallery" data-gallery="studybee">
+              <button class="gallery-main" type="button" data-image-index="0" aria-label="Open StudyBee screenshot 1">
+                <img src="./images/studybee1.png" alt="StudyBee screenshot 1">
+                <span class="gallery-open-hint">View gallery ↗</span>
+              </button>
+              <div class="gallery-thumbnails">
+                <button type="button" data-image-index="0" aria-label="View StudyBee screenshot 1"><img src="./images/studybee2.png" alt=""></button>
+                <button type="button" data-image-index="1" aria-label="View StudyBee screenshot 2"><img src="./images/studybee3.png" alt=""></button>
+                <button type="button" data-image-index="2" aria-label="View StudyBee screenshot 3"><img src="./images/studybee4.png" alt=""></button>
               </div>
-              <a
-                class="project-entry-link"
-                href="https://github.com/deticek/quizapp"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub ↗
-              </a>
             </div>
-            <div class="tags project-languages">
-              <span>TypeScript</span>
-              <span>Angular</span>
-              <span>Java</span>
-              <span>Spring Boot</span>
-              <span>MySQL</span>
+
+            <div class="project-content">
+              <span class="project-entry-type">PROJECT 03 · MOBILE</span>
+              <h3>StudyBee</h3>
+              <p>An Android productivity application focused on studying and time management, featuring a Pomodoro timer, session history and productivity statistics.</p>
+              <div class="tags project-languages">
+                <span>Java</span><span>Android</span><span>SQLite</span>
+              </div>
+              <div class="project-entry-links">
+                <a class="project-entry-link" href="https://github.com/deticek/studybee" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
             </div>
           </article>
         </div>
 
         <div class="all-projects reveal">
-          <a href="project.html" class="button button-dark">
-            Explore all projects <span>↗</span>
-          </a>
+          <a href="project.html" class="button button-dark">Explore all projects <span>↗</span></a>
         </div>
       </section>
 
@@ -573,5 +581,14 @@
     </main>
 
     <script src="i18n.js"></script>
+
+    <!-- PROJECT IMAGE LIGHTBOX -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project image gallery">
+      <button class="lightbox-close" type="button" aria-label="Close gallery">×</button>
+      <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Previous image">‹</button>
+      <img id="lightbox-image" src="" alt="Project screenshot">
+      <button class="lightbox-arrow lightbox-next" type="button" aria-label="Next image">›</button>
+      <div class="lightbox-counter" id="lightbox-counter"></div>
+    </div>
   </body>
 </html>
