@@ -189,5 +189,21 @@ const SL = {
   "An experimental Angular project focused on working with forms and user input.":
     "Eksperimentalni Angular projekt, osredotočen na obrazce in uporabniške vnose.",
   "An experimental web project built with Angular.":
-    "Eksperimentalni spletni projekt, narejen z Angularjem."
-};
+    "Eksperimentalni spletni projekt, narejen z Angularjem.",
+
+      // ---------- 404 stran ----------
+  "404 — Page Not Found | Aleks Detiček": "404 — Stran ne obstaja | Aleks Detiček",
+  "A LITTLE DETOUR": "MAJHEN OBVOZ",
+  "oops!": "ups!",
+  "wrong turn": "napačna pot",
+  "well, this is awkward...": "no, tole je pa nerodno...",
+  "This page got lost.": "Ta stran se je izgubila.",
+  "I looked everywhere, but couldn't find what you're looking for. Maybe it's time to head somewhere else?":
+    "Preiskal sem vse kotičke, vendar nisem našel tega, kar iščeš. Morda je čas, da se odpraviva drugam?",
+  "Take me home": "Nazaj na domačo stran",
+  "Explore my projects": "Poglej moje projekte",
+  "a little reminder": "majhen opomnik",
+  "Getting lost is part of the journey.": "Tudi izgubljanje je del poti.",
+  "Back to home ↑": "Nazaj na domačo stran ↑"
+
+  };

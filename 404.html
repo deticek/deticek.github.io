@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,8 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#FFFDF4">
     <meta name="robots" content="noindex, follow">
-
     <meta name="description" content="The page you're looking for could not be found.">
+
+    <script>
+        (function(){
+            var t = localStorage.getItem('theme') ||
+                (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+
+            document.documentElement.dataset.theme = t;
+        })();
+    </script>
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
@@ -16,19 +23,20 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="404.css">
 
     <script src="script.js" defer></script>
+    <script src="translations.js"></script>
 </head>
 <body>
 
     <div class="page-grain" aria-hidden="true"></div>
 
     <header class="topbar">
-        <a class="brand" href="/" aria-label="Aleks Detiček home">
+        <a class="brand" href="/#home" aria-label="Aleks Detiček home">
             <span class="brand-mark">a</span>
             <span class="brand-label">little corner of the internet</span>
         </a>
@@ -45,10 +53,16 @@
         <nav id="nav" class="nav">
             <a href="/#about">About</a>
             <a href="/#skills">Skills</a>
-            <a href="/#projects">Projects</a>
+            <a href="/project.html#projects">Projects</a>
             <a href="/#experience">Experience</a>
             <a href="/#education">Education</a>
             <a href="/#achievements">Achievements</a>
+
+            <div class="controls">
+                <button class="ctrl-btn" id="langToggle" aria-label="Jezik / Language">SL</button>
+                <button class="ctrl-btn" id="themeToggle" aria-label="Tema / Theme">☾</button>
+            </div>
+
             <a class="nav-contact" href="/#contact">Say hello <span>↗</span></a>
         </nav>
     </header>
@@ -113,13 +127,19 @@
 
     <footer class="footer section-wrap">
         <a class="footer-brand" href="/">a<span>.</span></a>
+
         <span>
             Made slowly, with curiosity
             <span class="footer-heart">♥</span>
         </span>
+
         <a href="/">Back to home ↑</a>
-        <span class="footer-year">© <span id="year">2026</span> ALEKS DETIČEK</span>
+
+        <span class="footer-year">
+            © <span id="year">2026</span> ALEKS DETIČEK
+        </span>
     </footer>
 
+    <script src="i18n.js"></script>
 </body>
 </html>
