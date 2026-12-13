@@ -75,7 +75,8 @@ const projects = {
     title: "15 Puzzle Game",
     languages: ["HTML", "CSS", "JavaScript"],
     description: "A classic sliding puzzle game where the player arranges numbered tiles in the correct order.",
-    github: "https://github.com/deticek/15-puzzle-game"
+    github: "https://github.com/deticek/15-puzzle-game",
+    website: "/projects/15-puzzle-game"
   },
 
   calculator: {
@@ -133,7 +134,7 @@ if (projectsList) {
         .join("");
 
       const websiteLink = project.website
-        ? `<a class="project-entry-link" href="${project.website}" target="_blank" rel="noopener noreferrer">Visit website ↗</a>`
+        ? `<a class="project-entry-link" href="${project.website}" target="_blank" rel="noopener noreferrer">Try it out ↗</a>`
         : "";
 
       return `
