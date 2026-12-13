@@ -76,7 +76,7 @@ const projects = {
     languages: ["HTML", "CSS", "JavaScript"],
     description: "A classic sliding puzzle game where the player arranges numbered tiles in the correct order.",
     github: "https://github.com/deticek/15-puzzle-game",
-    website: "/projects/15-puzzle-game"
+    website: "/projects/15-puzzle-game/"
   },
 
   calculator: {
