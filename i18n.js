@@ -22,16 +22,32 @@ function setLang(lang) {
   window.dispatchEvent(new Event('languageChanged'));
 
   textNodes().forEach((node) => {
-    if (!originals.has(node)) originals.set(node, node.nodeValue); // angleščina
+    if (!originals.has(node)) originals.set(node, node.nodeValue);
+
     const orig = originals.get(node);
     const key = orig.replace(/\s+/g, ' ').trim();
     const lead = orig.match(/^\s*/)[0];
     const trail = orig.match(/\s*$/)[0];
+
     node.nodeValue = lang === 'sl' && SL[key] ? lead + SL[key] + trail : orig;
   });
 
+  document.querySelectorAll('[data-i18n]').forEach((element) => {
+    if (!element.dataset.originalHtml) {
+      element.dataset.originalHtml = element.innerHTML;
+    }
+
+    const key = element.dataset.i18n;
+
+    if (lang === 'sl' && SL[key]) {
+      element.innerHTML = SL[key];
+    } else {
+      element.innerHTML = element.dataset.originalHtml;
+    }
+  });
+
   document.title = lang === 'sl' && SL[originalTitle] ? SL[originalTitle] : originalTitle;
-  langBtn.textContent = lang === 'sl' ? 'EN' : 'SL'; // pokaže jezik, na katerega preklopiš
+  langBtn.textContent = lang === 'sl' ? 'EN' : 'SL';
 }
 
 function setTheme(theme) {

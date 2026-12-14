@@ -544,9 +544,14 @@ button {
 }
 
 .about-signature span {
-  font-size: 18px;
-  color: var(--accent);
+  display: inline-block;
+  width: auto;
+  font-family: "Segoe UI Symbol", sans-serif;
+  font-size: 1.2em;
+  font-weight: normal;
+  line-height: 1;
   vertical-align: middle;
+  transform: none;
 }
 
 .about-stamp {
@@ -562,8 +567,10 @@ button {
   border: 1px solid var(--ink-line);
   border-radius: 50%;
   transform: rotate(9deg);
+  transform-origin: center;
   font: 8px var(--mono);
   letter-spacing: .05em;
+  -webkit-font-smoothing: antialiased;
 }
 
 .about-stamp strong {
@@ -728,7 +735,7 @@ button {
 
 .experience-date,
 .achievement-year {
-  font: 10px var(--mono);
+  font: 12px var(--mono);
   letter-spacing: .07em;
   color: var(--ink-soft);
   padding-top: 5px;
@@ -885,6 +892,11 @@ a.achievement-item:hover {
 }
 
 .contact-details a {
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+  align-self: flex-start;
+  margin-top: 10px;
   padding-bottom: 2px;
   border-bottom: 1px solid color-mix(in srgb, var(--accent) 65%, transparent);
 }

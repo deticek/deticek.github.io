@@ -58,13 +58,12 @@ const SL = {
   "Dev Environment": "Razvojno okolje",
   "Tools for building & collaboration.": "Orodja za razvoj in sodelovanje.",
   "Other": "Drugo",
-  "Useful things that don't fit a neat box.":
-    "Uporabne stvari, ki ne sodijo nikamor drugam.",
+  "Other useful skills I've acquired.":
+    "Druga uporabna znanja, ki sem jih pridobil.",
 
   // ---------- projekti (index) ----------
   "03 / THINGS I'VE MADE": "03 / KAJ SEM USTVARIL",
-  "Selected": "Izbrani",
-  "projects": "projekti",
+  "Selected projects": "Izbrani projekti",
   "A small collection of experiments and ideas.":
     "Majhna zbirka eksperimentov in idej.",
   "PROJECT 01": "PROJEKT 01",
@@ -113,8 +112,8 @@ const SL = {
   // ---------- dosežki ----------
   "06 / PROUD MOMENTS": "06 / PONOSNI TRENUTKI",
   "& certificates": "in certifikati",
-  "A couple of national competition results.":
-    "Nekaj rezultatov z državnih tekmovanj.",
+  "A selection of achievements and certifications.":
+    "Izbor dosežkov in certifikatov.",
   "2024 · NATIONAL": "2024 · DRŽAVNO",
   "2025 · NATIONAL": "2025 · DRŽAVNO",
   "2nd place": "2. mesto",
