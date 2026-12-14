@@ -8,12 +8,10 @@
     <meta name="description" content="The page you're looking for could not be found.">
 
     <script>
-        (function(){
-            var t = localStorage.getItem('theme') ||
-                (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-
-            document.documentElement.dataset.theme = t;
-        })();
+      (function () {
+        var t = localStorage.getItem('theme') || 'light';
+        document.documentElement.dataset.theme = t;
+      })();
     </script>
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
